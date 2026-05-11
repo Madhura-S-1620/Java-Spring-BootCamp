@@ -17,7 +17,7 @@ public class Array1 {
 
        
         int smallest = array[0];
-        int largest = array[0];
+        int largest = array[1];
 
         for (int i = 1; i < n; i++) {
             if (array[i] < smallest) {
